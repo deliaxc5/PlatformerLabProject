@@ -8989,7 +8989,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1951755439}
   - component: {fileID: 1951755438}
-  - component: {fileID: 1951755437}
+  - component: {fileID: 1951755440}
   m_Layer: 0
   m_Name: Goal
   m_TagString: Untagged
@@ -8997,18 +8997,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1951755437
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1951755436}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: affc194fc4b10114294484221749ed66, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Goal
 --- !u!61 &1951755438
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -9070,6 +9058,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1951755440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1951755436}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2ba7e8528c0c6945874803460ce8774, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PoleSound
+  clip: {fileID: 8300000, guid: ab737d76b2326694bb5756d263d3e2d9, type: 3}
 --- !u!1001 &1967267658
 PrefabInstance:
   m_ObjectHideFlags: 0
